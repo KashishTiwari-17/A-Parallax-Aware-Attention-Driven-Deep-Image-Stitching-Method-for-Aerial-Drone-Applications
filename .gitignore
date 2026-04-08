@@ -1,0 +1,6 @@
+stitch_env/
+venv/
+*.pth
+data/
+__pycache__/
+*.pyc
