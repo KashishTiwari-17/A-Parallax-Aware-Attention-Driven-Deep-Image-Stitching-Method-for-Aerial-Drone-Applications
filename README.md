@@ -137,22 +137,6 @@ python classical_stitch.py
 
 ---
 
-## ⚠️ Limitations
-
-* Minor distortions due to parallax
-* Visible seams in highly complex scenes
-* Black regions after warping (cropped in post-processing)
-
----
-
-## 🔮 Future Improvements
-
-* GAN-based stitching refinement
-* Multi-image panorama stitching
-* Real-time optimization
-* Advanced seam blending
-
----
 
 ## 👩‍💻 Author
 
@@ -160,6 +144,3 @@ python classical_stitch.py
 
 ---
 
-## ⭐ If you like this project
-
-Give it a ⭐ on GitHub!
